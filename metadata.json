@@ -1,0 +1,6 @@
+{
+  "name": "Black Seeker AI",
+  "description": "AI-powered Delta Exchange market analyzer using ICT, Smart Money Concepts, liquidity, and interactive candlestick charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
